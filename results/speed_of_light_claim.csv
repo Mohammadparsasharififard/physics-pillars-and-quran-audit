@@ -1,0 +1,11 @@
+convention,c_implied_km_s_or_value,error
+"R=mean, solar day, 12000 sidereal months",335452,+11.89%
+"R=mean, sidereal day, 12000 sidereal months",336371,+12.20%
+"R=perigee, solar day, 12000 sidereal months",311105,+3.77%
+"R=perigee, sidereal day, 12000 sidereal months",311957,+4.06%
+"R=apogee, solar day, 12000 sidereal months",354913,+18.39%
+"R=apogee, sidereal day, 12000 sidereal months",355884,+18.71%
+"R=mean, solar day, 1000 solar years of lunar travel",373700,+24.65%
+"R=mean, sidereal day, 1000 solar years of lunar travel",374723,+24.99%
+R* required for exact c (solar day),343537 km,not a physical lunar distance
+R* required for exact c (sidereal day),342599 km,not a physical lunar distance

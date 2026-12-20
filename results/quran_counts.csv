@@ -1,0 +1,23 @@
+claim,claimed,counted,verdict,method_note
+dunya (world),115,115,EXACT MATCH,substring incl. ad-dunya: VERIFIED
+akhirah (hereafter),115,115,EXACT MATCH,incl. al-akhirah (madda->alef): VERIFIED
+malaika (angels),88,68,MISMATCH (-20),plural only; singular ملك is a HOMOGRAPH (king/angel): claim ill-defined at letter level
+shaytan-complex,88,88,EXACT MATCH,"shaytan + shayateen, all forms: VERIFIED"
+hayat (life),145,71,MISMATCH (-74),rasm spelling حَيَوٰة; imla'i حياة never occurs in rasm
+mawt (death) all forms,145,87,MISMATCH (-58),substring incl. yamutu verb forms
+al-mawt noun (exact),145,35,MISMATCH (-110),exact word forms
+yawm (day) all forms,365,451,MISMATCH (+86),incl. yawman/yawmihim/yawma'idhin
+yawm exact token,365,217,MISMATCH (-148),bare form only
+ayyam (days),,28,reference,no famous claim
+shahr (month),12,20,MISMATCH (+8),incl. ashhuran
+samawat (heavens),,190,reference,all forms
+sab' samawat (seven heavens),7,7,EXACT MATCH,"verses containing both, any word order: VERIFIED"
+ard (earth),,469,reference,all forms
+Allah,2699,2557,MISMATCH (-142),"in verse text, incl. Allahumma"
+Allah + 112 basmalas,2699,2669,MISMATCH (-30),verse text + unnumbered Basmalas
+quran,70,70,EXACT MATCH,rasm spelling qaf-ra-hamza-alef-nun: VERIFIED
+qalu (they said),332,250,MISMATCH (-82),claimed = qul
+qul (say!),332,294,MISMATCH (-38),imperative singular
+bahr (sea),32,40,MISMATCH (+8),word-internal incl. Bahrain
+barr (land),13,19,MISMATCH (+6),exact forms only; word-level substring is meaningless
+bismillah phrase in verses,2,2,EXACT MATCH,Fatiha 1:1 + Naml 27:30; + 112 unnumbered basmalas = 114

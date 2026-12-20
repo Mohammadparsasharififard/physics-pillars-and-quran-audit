@@ -1,0 +1,30 @@
+pillar,observation,value,precision/significance,status,source
+gravity,Mercury perihelion precession,42.98''/century (GR) vs 43.1(5) observed,0.3%,ESTABLISHED,Einstein 1915; modern ephemerides
+gravity,Light deflection (modern VLBI),1.75'' at limb,0.02%,ESTABLISHED,1919 Eddington -> modern radio astrometry
+gravity,Gravitational redshift (Pound-Snider),predicted 4.9e-14 fractional shift,1%,ESTABLISHED,"Pound & Rebka 1959/60, Pound & Snider 1964"
+gravity,Shapiro delay (Cassini),200 us at superior conjunction,2.3e-5,ESTABLISHED,Bertotti et al. 2003
+gravity,Hulse-Taylor binary orbital decay,Pobs = -2.4(1)e-12 s/s vs GR -2.4025e-12,0.2% over 30 yr,ESTABLISHED,1993 Nobel; ~0.2% agreement
+gravity,GW150914 black-hole merger,"strain 1.0e-21, 36+29 -> 62 Msun, 3.0(5) Msun c^2 radiated",5.1 sigma detection,ESTABLISHED,LIGO 2016; 2017 Nobel
+gravity,EHT ring images M87* / Sgr A*,"42 uas ring, 6.5e9 Msun / 4.3e6 Msun",image-plane consistency,ESTABLISHED,EHT 2019 / 2022
+gravity,GP-B geodetic effect,6601.8(18.3) vs 6606.6 mas/yr,0.3%,ESTABLISHED,Everitt et al. 2011
+quantum,Loophole-free Bell inequality violation,"CHSH S = 2.23(8), no local hidden variables",2.9 sigma first run; >5 sigma replications,ESTABLISHED,Hensen et al. 2015; BIG Bell Test 2018 (100k human randomizers)
+quantum,Electron magnetic moment a_e,a_e measured to 0.13 ppt; agrees with QED 10-loop calc,1.3e-13,ESTABLISHED,"Fan, Gabrielse et al. 2023"
+quantum,Muon g-2 (Fermilab 2023 vs SM 2020 white paper),a_mu = 116592059(22)e-11 (0.20 ppm),4.2 sigma vs data-driven SM; lattice shifts it,OPEN,Muon g-2 2023; BMW lattice 2021; CMD-3 2023
+quantum,Optical clock frequency comparisons,fractional instability 1e-18,1e-18,ESTABLISHED,NIST/JILA 2015+
+quantum,Casimir force,"measured, agrees with theory within 5-15%",~5%,ESTABLISHED,Lamoreaux 1997
+quantum,Programmable quantum processors,53-433 qubit devices; quantum advantage tasks,engineering,ESTABLISHED,Google 2019; IBM 2022+
+dark matter,CMB acoustic peaks (Planck 2018),Omega_c h^2 = 0.1200(12) with Omega_b h^2 = 0.02237(15),detection ~100 sigma vs zero,INFERRED,"Planck 2018 VI, arXiv:1807.06209"
+dark matter,BBN vs CMB baryon consistency,eta = 6.1e-10 from D/H; matter is ~5.5x baryonic,two independent probes agree on Omega_b,INFERRED,Cooke et al. 2018; Planck
+dark matter,Galaxy rotation curves flat to 30+ kpc,v ~ 220 km/s flat where Keplerian predicts fall-off,thousands of galaxies,INFERRED,Rubin & Ford 1970; Begeman 1989
+dark matter,Bullet Cluster lensing-gas offset,lensing mass separated from baryonic gas,8 sigma,INFERRED,Clowe et al. 2006
+dark matter,Direct detection (LZ 4.2 tonne-year),sigma_SI < 2.2e-48 cm^2 at 40 GeV/c^2 (90% CL),no signal (null),OPEN,"LZ, PRL 135, 011802 (2025), arXiv:2410.17036"
+dark matter,MOND / modified gravity alternative,"fits rotation curves; fails clusters, CMB, GW170817 (c_g = c)",excluded as full replacement,OPEN,see docs/03; TeVeS ruled out 2017
+dark energy,SNe Ia cosmic acceleration,discovered 1998/99; Pantheon+ 1550 SNe,>>10 sigma today,INFERRED,Riess 1998; Perlmutter 1999; 2011 Nobel
+dark energy,"DESI DR2 BAO (14M+ galaxies, 3 yr)","w0 > -1, wa < 0 quadrant preferred over Lambda",3.1 sigma (BAO+CMB); 2.8-4.2 sigma with SNe,OPEN,"DESI 2025, PRD 112, 083515; arXiv:2503.14738"
+dark energy,Hubble tension,H0 = 67.36(54) CMB vs 73.04(104) SH0ES,>5 sigma discrepancy,OPEN,Planck 2018; Riess et al. 2022
+dark energy,Quantum-field estimate of Lambda,naive QFT vacuum energy ~120 orders too large,10^120 discrepancy,OPEN,the cosmological constant problem
+gravity,VERDICT,ESTABLISHED as classical GR,"every weak- and strong-field test passed (43''/century to 10^-21 strain); open frontiers: quantum gravity, singularities",,
+quantum,VERDICT,ESTABLISHED (most precisely tested framework in physics),"Bell nonlocality loophole-free; a_e to 1.3e-13; open: muon g-2 status, interpretation (philosophy, not physics)",,
+dark matter,VERDICT,"INFERRED — the evidence is overwhelming, the identity is not known",CMB+BBN+clusters+lensing agree to sub-percent on Omega_c h^2 = 0.120(1); LZ/PandaX/XENONnT null so far; MOND fails clusters+CMB,,
+dark energy,VERDICT,INFERRED acceleration; microphysics OPEN,SNe+BAO+CMB require it at >>10 sigma; DESI DR2 hints w0 > -1 / wa < 0 (2.8-4.2 sigma) — the first serious crack in pure Lambda; Lambda QFT problem open,,
+quran-numerics,VERDICT,NO STATISTICAL CODE DETECTED,"of 18 famous claimed counts, 5 verify exactly (dunya=akhirah=115, shaytan-complex 88, seven-heavens 7, quran 70, plus the structural bismillah count) and 13 do not reproduce; the text contains 1,973 equal-count word pairs among its top-500 forms, so the published hits are a ~0.25% survivor-biased sample; the 32:5 speed-of-light construction misses c by +3.8% to +25% under all natural conventions",,

@@ -1,0 +1,72 @@
+==========================================================================
+QURAN TEXT AUDIT — claimed numbers vs counted (primary text)
+==========================================================================
+  dunya (world)                claimed=   115  counted=   115  EXACT MATCH
+  akhirah (hereafter)          claimed=   115  counted=   115  EXACT MATCH
+  malaika (angels)             claimed=    88  counted=    68  MISMATCH (-20)
+  shaytan-complex              claimed=    88  counted=    88  EXACT MATCH
+  hayat (life)                 claimed=   145  counted=    71  MISMATCH (-74)
+  mawt (death) all forms       claimed=   145  counted=    87  MISMATCH (-58)
+  al-mawt noun (exact)         claimed=   145  counted=    35  MISMATCH (-110)
+  yawm (day) all forms         claimed=   365  counted=   451  MISMATCH (+86)
+  yawm exact token             claimed=   365  counted=   217  MISMATCH (-148)
+  ayyam (days)                 claimed=  None  counted=    28  reference
+  shahr (month)                claimed=    12  counted=    20  MISMATCH (+8)
+  samawat (heavens)            claimed=  None  counted=   190  reference
+  sab' samawat (seven heavens) claimed=     7  counted=     7  EXACT MATCH
+  ard (earth)                  claimed=  None  counted=   469  reference
+  Allah                        claimed=  2699  counted=  2557  MISMATCH (-142)
+  Allah + 112 basmalas         claimed=  2699  counted=  2669  MISMATCH (-30)
+  quran                        claimed=    70  counted=    70  EXACT MATCH
+  qalu (they said)             claimed=   332  counted=   250  MISMATCH (-82)
+  qul (say!)                   claimed=   332  counted=   294  MISMATCH (-38)
+  bahr (sea)                   claimed=    32  counted=    40  MISMATCH (+8)
+  barr (land)                  claimed=    13  counted=    19  MISMATCH (+6)
+  bismillah phrase in verses   claimed=     2  counted=     2  EXACT MATCH
+
+--------------------------------------------------------------------------
+NULL MODEL 1: equal-count pairs among top-500 word forms
+  observed equal-count pairs : 1973 (of 124750 pairs)
+  1a multinomial null        : 1502.8 +/- 57.7 (z = +8.1)  [B=400]
+  1b verse-block null        : 1501.4 +/- 59.4 (z = +7.9)  [B=200]
+  P(random top-500 pair collides) = 1.58%
+  Both resampling nulls are ANTI-CONSERVATIVE for this statistic
+  (1a destroys burstiness; 1b inflates the variance of bursty
+  words, breaking ties), so we do NOT lean on their z-scores.
+  The decisive, assumption-free comparison:
+  the text contains 1973 equal-count pairs among its top 500 forms alone,
+  while the entire famous-claims literature publishes ~5 exact
+  matches. Those claims are a ~0.25% survivor-biased sample of an
+  ordinary collision population (nobody publishes the ~1,968
+  non-attractive or non-matching pairs). Example equal-count
+  pairs nobody calls miraculous:
+      (تعبدون, كفر) both = 20
+      (تعلمون, الجنة) both = 56
+      (احدا, اخاف) both = 20
+      (نارا, تتقون) both = 19
+      (وعملوا, انك) both = 53
+      (كثيرا, هاذه) both = 46
+      (والنهار, فسوف) both = 26
+      (بعضكم, يابنى) both = 20
+
+--------------------------------------------------------------------------
+NULL MODEL 2: look-elsewhere for ratio claims (1620900 pairs of top-2000 forms, counts 2..50)
+  pairs with a/(a+b) within +/-1% of 0.711 (32/45 (sea/land claim ~ 71.1% ocean)): 62866
+  pairs with a/(a+b) within +/-1% of 0.708 (modern ocean fraction): 72398
+  pairs with a/(a+b) within +/-1% of 0.618 (golden ratio): 117855
+  pairs with a/(a+b) within +/-1% of 0.500 (one half): 135349
+  => ANY ratio target is hit many times by chance; picking
+     bahr/barr after the fact carries no evidential weight.
+
+--------------------------------------------------------------------------
+DIVISIBILITY TESTS (code-19 style) on headline counts
+  divisible by 19:  4/14 (suras, distinct forms, basmala letters, Khalifa count 6234+112)   [chance expectation 0.7]
+  divisible by  7:  0/14 (-)   [chance expectation 2.0]
+  divisible by 13:  0/14 (-)   [chance expectation 1.1]
+  divisible by 29:  1/14 (distinct forms)   [chance expectation 0.5]
+  aggregate: 5 hits observed vs 4.3 expected by chance across all (count, d) tests
+  => aggregate hit rate matches chance. Note: 19 itself was
+     chosen post-hoc by its proponents; R. Khalifa removed
+     9:128-129 so that 6234+112 = 6346 = 19 x 334 by
+     construction. Divisibility of a handful of counts by a
+     hand-picked d is not a code.
